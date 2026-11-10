@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.konekinhanivia"
+    namespace = "com.example.konekinkayfa"
     compileSdk = 36
 
     defaultConfig {

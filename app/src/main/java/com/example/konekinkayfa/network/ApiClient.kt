@@ -1,4 +1,4 @@
-package com.example.konekinhanivia.network
+package com.example.konekinkayfa.network
 
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor

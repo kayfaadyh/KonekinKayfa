@@ -1,4 +1,4 @@
-package com.example.konekinhanivia
+package com.example.konekinkayfa
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

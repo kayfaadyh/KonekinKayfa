@@ -1,17 +1,14 @@
-package com.example.konekinhanivia
+package com.example.konekinkayfa
 
 import android.content.Intent
 import android.os.Bundle
 import android.widget.ArrayAdapter
 import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import com.example.konekinhanivia.databinding.ActivityMainBinding
-import com.example.konekinhanivia.model.Data
-import com.example.konekinhanivia.model.Users
-import com.example.konekinhanivia.network.ApiClient
+import com.example.konekinkayfa.databinding.ActivityMainBinding
+import com.example.konekinkayfa.model.Data
+import com.example.konekinkayfa.model.Users
+import com.example.konekinkayfa.network.ApiClient
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response

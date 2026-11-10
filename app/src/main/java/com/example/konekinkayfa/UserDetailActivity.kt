@@ -1,11 +1,11 @@
-package com.example.konekinhanivia
+package com.example.konekinkayfa
 
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.konekinhanivia.databinding.ActivityUserDetailBinding
-import com.example.konekinhanivia.model.UserDetail
-import com.example.konekinhanivia.network.ApiClient
+import com.example.konekinkayfa.databinding.ActivityUserDetailBinding
+import com.example.konekinkayfa.model.UserDetail
+import com.example.konekinkayfa.network.ApiClient
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response

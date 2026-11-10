@@ -1,4 +1,4 @@
-package com.example.konekinhanivia.model
+package com.example.konekinkayfa.model
 
 import com.google.gson.annotations.SerializedName
 

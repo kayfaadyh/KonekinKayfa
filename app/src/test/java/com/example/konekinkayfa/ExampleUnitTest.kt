@@ -1,4 +1,4 @@
-package com.example.konekinhanivia
+package com.example.konekinkayfa
 
 import org.junit.Test
 
